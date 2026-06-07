@@ -1,0 +1,11 @@
+import{c,j as e,b as i}from"./index-Cu8jJZ6A.js";import{G as t}from"./github-C0TBbhcg.js";/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const r=c("ExternalLink",[["path",{d:"M15 3h6v6",key:"1q9fwt"}],["path",{d:"M10 14 21 3",key:"gplh6r"}],["path",{d:"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6",key:"a6xqqp"}]]);/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const l=c("Rocket",[["path",{d:"M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z",key:"m3kijz"}],["path",{d:"m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z",key:"1fmvmk"}],["path",{d:"M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0",key:"1f8sc4"}],["path",{d:"M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5",key:"qeys4"}]]);function h(){return e.jsxs("section",{className:"section-shell projects",id:"projects",children:[e.jsxs("div",{className:"section-heading","data-reveal":!0,children:[e.jsx("span",{children:"Projects"}),e.jsx("h2",{children:"Selected work across commerce, education, AI healthcare, and agritech."})]}),e.jsx("div",{className:"projects-grid",children:i.map(s=>e.jsxs("article",{className:`project-card accent-${s.accent}`,"data-reveal":!0,children:[e.jsxs("div",{className:"project-media","aria-hidden":"true",children:[e.jsx(l,{size:34}),e.jsx("span",{children:s.category})]}),e.jsxs("div",{className:"project-body",children:[e.jsx("p",{children:s.category}),e.jsx("h3",{children:s.title}),e.jsx("span",{children:s.description}),e.jsx("div",{className:"feature-list",children:s.features.map(a=>e.jsx("small",{children:a},a))}),e.jsx("div",{className:"stack-list",children:s.stack.map(a=>e.jsx("em",{children:a},a))}),e.jsxs("div",{className:"project-actions",children:[e.jsxs("a",{href:"#","aria-label":`${s.title} live demo`,children:[e.jsx(r,{size:17}),"Live Demo"]}),e.jsxs("a",{href:"#","aria-label":`${s.title} GitHub`,children:[e.jsx(t,{size:17}),"GitHub"]})]})]})]},s.title))})]})}export{h as default};
