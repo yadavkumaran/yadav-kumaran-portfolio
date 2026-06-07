@@ -1,0 +1,41 @@
+Yadav Kumaran K N
+AI & ML Student | Full Stack Developer | Software Developer
+
+Email: yadavkumaran22200@gmail.com
+Phone: +91 9842647947
+Location: Coimbatore, Tamil Nadu, India
+
+Profile
+Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at Sri Krishna College of Engineering and Technology, Coimbatore. Passionate about building real-world software applications, solving problems, learning new technologies, and creating modern web experiences.
+
+Education
+Bachelor of Engineering in Computer Science Engineering, Artificial Intelligence and Machine Learning
+Sri Krishna College of Engineering and Technology, Coimbatore
+
+Higher Secondary Education
+SBOA School Matric Higher Secondary School
+
+Skills
+Programming: Java, Python, JavaScript
+Frontend: HTML5, CSS3, Tailwind CSS, React.js
+Backend: Node.js, Express.js, Java Servlets
+Database: MySQL
+Tools: Git, GitHub, VS Code, IntelliJ IDEA, Canva
+Concepts: Data Structures, Machine Learning Fundamentals, Problem Solving, Communication Skills, Critical Thinking
+
+Projects
+E-Commerce Full Stack Web Application: Node.js, Express.js, MySQL, HTML, CSS, JavaScript
+EduConnect: Student Management System
+Vaidhiya: AI Based Doctor Management System
+Agro Link: Farmer to Customer Platform
+CodeAlpha Internship Projects: Full Stack Development internship tasks
+
+Experience
+Full Stack Development Intern, CodeAlpha
+June 2026 - July 2026
+
+Achievements
+Completed Java Full Stack Development Course
+Completed CodeAlpha Full Stack Internship
+Won INR 1000 Cash Prize in Technical Competition
+Built Multiple Full Stack Applications
